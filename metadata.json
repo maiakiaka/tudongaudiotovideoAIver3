@@ -1,0 +1,5 @@
+{
+  "name": "Ver5 khớp audio voi video",
+  "description": "An AI-powered tool that analyzes audio voiceovers to generate precise, 8-second segmented video prompts for the Veo3.1 model.",
+  "requestFramePermissions": []
+}
